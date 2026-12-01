@@ -1,6 +1,28 @@
 {
  "releases": [
   {
+   "tag_name": "v0.5.14",
+   "draft": false,
+   "prerelease": false,
+   "body": "Pause and resume: big downloads (crate digs, Back Ups, Retry missed, imported lists) have a Pause button, and anything paused or cut off when SoulSearch closed shows under \"Not finished\" on the Dashboard with Resume. If the Soulseek connection drops, downloads now wait for it to come back instead of failing the rest of the list. Fewer clean versions: more clean labels are recognised, explicit-labelled copies are preferred when Spotify says a track is explicit, and files tagged as clean are skipped.\n",
+   "published_at": "2026-12-01T14:24:24Z",
+   "html_url": "https://github.com/getsoulsearch/soulsearch-downloads/releases/tag/v0.5.14",
+   "assets": [
+    {
+     "name": "SoulSearch.exe",
+     "size": 71156773,
+     "digest": "sha256:444fa1a88a2253a74625ad0e2d2d1360d9b805279c115e3257b7556bd4601d96",
+     "browser_download_url": "https://github.com/getsoulsearch/soulsearch-downloads/releases/download/v0.5.14/SoulSearch.exe"
+    },
+    {
+     "name": "SoulSearch.exe.sha256",
+     "size": 81,
+     "digest": "sha256:0243926f0c6d0215577b0174d0dfe256959d4fff14dae736febc1d2ae83b91fd",
+     "browser_download_url": "https://github.com/getsoulsearch/soulsearch-downloads/releases/download/v0.5.14/SoulSearch.exe.sha256"
+    }
+   ]
+  },
+  {
    "tag_name": "v0.5.13",
    "draft": false,
    "prerelease": false,
@@ -140,7 +162,7 @@
    "tag_name": "v0.5.9",
    "draft": false,
    "prerelease": false,
-   "body": "Retry missed: the Sync page can try the tracks a source couldn't get again, one source or all at once (handy after better Wi-Fi or a Quality change). SoundCloud likes follow your Quality list again: SoundCloud's own copy is only used if \"SoundCloud / YouTube\" is in the list. New users get a Finish setup card on the Dashboard, and folders can be picked with Choose\u2026. Settings has an Open logs folder button. Soulseek restarts more calmly and never during downloads, and the sidebar says when it can't connect. Updates work in folders with accented names, settings can't be lost in a crash, and Soulseek and ffmpeg downloads are checked before installing.\n",
+   "body": "Retry missed: the Sync page can try the tracks a source couldn't get again, one source or all at once (handy after better Wi-Fi or a Quality change). SoundCloud likes follow your Quality list again: SoundCloud's own copy is only used if \"SoundCloud / YouTube\" is in the list. New users get a Finish setup card on the Dashboard, and folders can be picked with Choose\u00e2\u20ac\u00a6. Settings has an Open logs folder button. Soulseek restarts more calmly and never during downloads, and the sidebar says when it can't connect. Updates work in folders with accented names, settings can't be lost in a crash, and Soulseek and ffmpeg downloads are checked before installing.\n",
    "published_at": "2026-11-10T17:25:27Z",
    "html_url": "https://github.com/getsoulsearch/soulsearch-downloads/releases/tag/v0.5.9",
    "assets": [
