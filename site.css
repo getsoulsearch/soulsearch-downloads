@@ -352,3 +352,7 @@ h2, h3, .dlpanel h2, .latest h3 { font-size: 12px; }
 .boxtitle { display: flex; align-items: center; background: linear-gradient(90deg, var(--navy), var(--navy-lit)); color: #fff; font: 700 12px/1.3 var(--sans); padding: 3px 4px 3px 8px; }
 .boxbody { display: flex; gap: 16px; align-items: flex-start; padding: 14px 16px 16px; }
 .win:first-of-type .boxtitle .ctl { display: flex; }
+
+/* The animated pixel bird in the top banner: exact fractions of the 96x90 GIF, so it stays sharp. */
+.win:first-of-type .title img { width: 48px; height: 45px; image-rendering: pixelated; }
+@media (max-width: 700px) { .win:first-of-type .title img { width: 32px; height: 30px; } }
