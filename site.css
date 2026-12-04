@@ -358,10 +358,10 @@ h2, h3, .dlpanel h2, .latest h3 { font-size: 12px; }
 @media (max-width: 700px) { .win:first-of-type .title img { width: 32px; height: 30px; } }
 
 /* Home page: the animated bird in a raised grey tile, like the app's buttons. Shown at the GIF's own 96x90 so it stays sharp. */
-.birdbox { width: 150px; height: 150px; display: flex; align-items: center; justify-content: center; margin: 0 0 18px; background: var(--face);
+.birdbox { width: 150px; height: 150px; display: flex; align-items: center; justify-content: center; margin: 18px 0 0; background: var(--face);
   border: 1px solid var(--white); border-right-color: var(--dark); border-bottom-color: var(--dark); box-shadow: var(--bevel-out); }
 .birdbox img { width: 96px; height: 90px; image-rendering: pixelated; }
-@media (max-width: 700px) { .birdbox { width: 120px; height: 120px; margin: 0 auto 16px; } }
+@media (max-width: 700px) { .birdbox { width: 120px; height: 120px; margin: 16px auto 0; } }
 
 /* Home layout: the download panel never gets squeezed thinner than 280px (it did at tablet widths). */
 .body > .home { grid-template-columns: minmax(0, 700px) minmax(280px, 1fr); gap: clamp(32px, 5vw, 80px); }
